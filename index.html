@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080b12" />
+    <meta name="description" content="An interactive WebXR smartphone product experience." />
+    <title>ORBIT — Smartphone Experience</title>
+    <script type="module" crossorigin src="./assets/index-CL6mosTm.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BIkxOGsZ.css">
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Orbit home"><span class="brand-mark">O</span> ORBIT<span class="brand-dot">.</span></a>
+      <div class="top-meta"><span class="live-dot"></span> INTERACTIVE PRODUCT LAB</div>
+      <a class="portfolio-link" href="https://kkr.genaistudio.in/" target="_blank" rel="noreferrer">PORTFOLIO ↗</a>
+    </header>
+
+    <main class="layout">
+      <section class="intro">
+        <p class="eyebrow">NEXT-GEN DEVICE / 001</p>
+        <h1>Meet the future<br /><span>in your hands.</span></h1>
+        <p class="intro-copy">Explore every angle. Discover the details. Experience the device in your own space.</p>
+        <div class="feature-line"><span>01 / 360° INSPECTION</span><i></i><span>02 / SPATIAL EXPERIENCE</span></div>
+      </section>
+
+      <section class="stage-wrap" aria-label="Interactive 3D smartphone viewer">
+        <div class="stage-label"><span class="live-dot"></span> LIVE 3D VIEWPORT <span class="stage-label-right">DRAG TO ROTATE</span></div>
+        <div id="stage"></div>
+        <div class="model-caption"><span>ORBIT ONE</span><small>CONCEPT DEVICE · 2026</small></div>
+        <div class="loading" id="loading"><span class="loader"></span><span>INITIALISING EXPERIENCE</span></div>
+      </section>
+
+      <aside class="controls">
+        <div class="control-heading"><span>PRODUCT EXPLORER</span><span class="index">01—05</span></div>
+        <div class="mode-list">
+          <button class="mode active" data-mode="explore"><span class="mode-number">01</span><span><b>Explore</b><small>Rotate & inspect</small></span><span class="mode-arrow">↗</span></button>
+          <button class="mode" data-mode="discover"><span class="mode-number">02</span><span><b>Discover</b><small>Component overview</small></span><span class="mode-arrow">↗</span></button>
+          <button class="mode" data-mode="customise"><span class="mode-number">03</span><span><b>Customise</b><small>Choose your finish</small></span><span class="mode-arrow">↗</span></button>
+        </div>
+
+        <div class="detail-panel" id="detailPanel">
+          <p class="eyebrow">DEVICE DETAILS</p>
+          <h2 id="detailTitle">Precision, reimagined.</h2>
+          <p id="detailText">A sculpted silhouette, refined metal edges and a seamless glass finish. Drag the device to explore its form.</p>
+        </div>
+
+        <div class="finish-panel" id="finishPanel">
+          <p class="eyebrow">SELECT FINISH</p>
+          <div class="swatches">
+            <button class="swatch selected" data-color="#71869b" aria-label="Titanium blue" title="Titanium Blue"></button>
+            <button class="swatch" data-color="#b9b7b0" aria-label="Silver" title="Silver"></button>
+            <button class="swatch" data-color="#24272e" aria-label="Graphite" title="Graphite"></button>
+            <button class="swatch" data-color="#a98766" aria-label="Champagne" title="Champagne"></button>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button class="action-button secondary" id="explodeBtn"><span>✣</span> EXPLODED VIEW</button>
+          <div id="arMount"><button class="action-button primary" id="arFallback" title="AR availability is checked on your device">VIEW IN AR <span>↗</span></button></div>
+        </div>
+        <p class="compat" id="compat">Checking immersive capabilities…</p>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <span>DESIGNED AS A WEBXR PORTFOLIO EXPERIENCE</span>
+      <span>THREE.JS <i>×</i> WEBXR <i>×</i> REAL-TIME 3D</span>
+      <span>© 2026 ORBIT LAB</span>
+    </footer>
+  </body>
+</html>
